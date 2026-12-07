@@ -35,7 +35,7 @@ do
     title.Size = UDim2.new(1, -20, 0, 58)
     title.Position = UDim2.fromOffset(10, 25)
     title.Font = Enum.Font.GothamBlack
-    title.Text = "VALTRIX ON TOP 🔥"
+    title.Text = "VΛLTRIX ON TOP 🔥"
     title.TextColor3 = Color3.new(1, 1, 1)
     title.TextScaled = true
     title.Parent = panel
